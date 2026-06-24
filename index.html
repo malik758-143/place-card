@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Single File Card</title>
+    <style>
+        /* Reset default browser layout spaces */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'comic sons';
+        }
+
+        /* Center the card perfectly on the screen */
+        body {
+            background-color: #111827; /* Modern dark background */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        /* Main Card Container Box */
+        .card {
+            background-color: #1f2937; /* Slightly lighter box contrast */
+            width: 350px;
+            border-radius: 12px;
+            overflow: hidden; /* Clips the image corners to match the card radius */
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+            transition: transform 0.3s ease;
+        }
+
+        /* Subtle lift animation when mouse hovers over card */
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        /* Layout for the Top Card Banner Photo */
+        .card-img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover; /* Centers and handles aspect ratio nicely */
+        }
+
+        /* Content Container to create safe inner breathing space */
+        .card-body {
+            padding: 20px;
+        }
+
+        /* Category Badge container spacing */
+        .badge-container {
+            margin-bottom: 12px;
+        }
+
+        /* Inline Category Pill Buttons */
+        .badge {
+            background-color: #374151;
+            color: #38bdf8; /* Vibrant sky-blue text color accent */
+            font-size: 12px;
+            font-weight: 600;
+            padding: 4px 10px;
+            border-radius: 20px;
+            margin-right: 6px;
+        }
+
+        /* Heading typography */
+        .card-title {
+            color: #f9fafb;
+            font-size: 20px;
+            margin-bottom: 10px;
+            line-height: 1.4;
+        }
+
+        /* Description Paragraph blocks */
+        .card-desc {
+            color: #9ca3af; /* Muted gray for reading legibility */
+            font-size: 14px;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        /* Action Link styled as a block button element */
+        .card-btn {
+            display: inline-block;
+            background-color: #38bdf8;
+            color: #111827;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            padding: 10px 18px;
+            border-radius: 6px;
+            width: 100%; /* Spans across entire width of inner body card layout */
+            text-align: center;
+            transition: background-color 0.2s ease;
+        }
+
+        /* Button Hover state feedback effect */
+        .card-btn:hover {
+            background-color: #0ea5e9;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <img class="card-img" src="image.2.jpg" alt="Nature Landscape">
+        
+        <div class="card-body">
+            
+            <div class="badge-container">
+                <span class="badge">Nature</span>
+                <span class="badge">Travel</span>
+            </div>
+            
+            <h2 class="card-title">Explore the Serenity of Alpine Lakes</h2>
+            
+            <p class="card-desc">
+            A MOUNTAINY VIEW FOR RELAXING MIND.MUST VISIT PLACES IN THE WORLD WITH FRESH AIR AND A BEAUTIFULL NATURE SITE .....
+            </p>
+            
+            <a href="#" class="card-btn">Read More</a>
+            
+        </div>
+    </div>
+
+</body>
+</html>
